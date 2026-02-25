@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"controladores","c":"SistemaCombate","l":"calcularDanio(int, int, boolean)","u":"calcularDanio(int,int,boolean)"},{"p":"controladores","c":"SistemaCombate","l":"SistemaCombate()","u":"%3Cinit%3E()"}];updateSearchResults();
